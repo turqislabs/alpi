@@ -28,6 +28,7 @@ Alpi floats on your desktop (or lives in the menu bar). Every screenshot lands i
 **Orbit** as a card you can drag anywhere, edit, pin or turn into text. Drop files on Alpi
 to convert them.
 
+- **Island** – Alpi can live around your Mac’s camera: hover for screenshots, shelf, clipboard, music, your next event, a focus timer and a **prompter** that scrolls your notes right below the camera, or drag files up to convert them (a small capsule on Macs without a notch)
 - **Capture** – area, window, full screen, **scrolling capture**, text from an area, self-timer
 - **Record** – screen video (MP4/GIF) with clicks, pressed keys, microphone, system audio and a camera bubble
 - **Edit** – arrows, text, highlights, counters, **redaction** (auto-detects e-mails, IBANs, faces …), beautiful frames and **device frames** (laptop, browser, phone, tablet or your own)
@@ -96,7 +97,8 @@ Made by **turQis Labs**, Berlin.
 **Alpi** ist ein kleiner schwebender Begleiter für den Mac: Screenshots (auch scrollend), Bildschirmvideos,
 Editor mit Schwärzen und Geräterahmen, Suche im Bildtext (auch in Downloads), Schritt-Anleitungen,
 Übersetzen im Bild, Texterkennung, QR-Codes, Zwischenablage-Verlauf, Umwandeln per Drag & Drop und
-„Frag Alpi“ mit Apple Intelligence. Die App spricht Deutsch und Englisch.
+„Frag Alpi“ mit Apple Intelligence. Auf Wunsch wohnt Alpi als Insel an der Kamera, mit Musik, Terminen,
+Fokus-Timer und Prompter. Die App spricht Deutsch und Englisch.
 
 **Öffentliche Beta – kostenlos, solange sie Beta ist.**
 
