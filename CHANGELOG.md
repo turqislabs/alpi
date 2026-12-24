@@ -2,7 +2,7 @@
 
 ## 0.11 Beta – Alpi moves into the notch
 
-- Alpi Island: a third home around the camera (Settings › Where Does Alpi Live?); a small capsule in the menu bar on Macs without a notch
+- Alpi Island: a third home around the camera (Settings › General); a small capsule in the menu bar on Macs without a notch
 - Hover to ask or search and for screenshots, shelf, clipboard history and quick actions; click keeps it open, ⌃⌥A opens and closes it
 - New screenshots pop out with Edit, Copy and Pin
 - Drag files up to convert, make small, park or AirDrop them, with progress next to the camera
@@ -11,10 +11,16 @@
 - Music: a small wave next to the camera while Apple Music or Spotify plays; title, pause and skip in the open island
 - Next event with a reminder and a Join button for video calls (off until you turn it on; Alpi only reads your calendar)
 - Prompter: your own notes scroll right below the camera; adjust the speed, pause, or hover to make it wait (island only, text stays on your Mac)
+- Arrange windows: drag a window to the island or click one of six positions (island only, needs Accessibility)
+- Quick note (⌃⌥N): type, Return, done; notes stay on your Mac (island only)
+- Before a call: check camera picture and microphone level, nothing is recorded (island only)
+- Stay awake: keeps the Mac and display from sleeping
+- Settings in seven sections, the most common ones right in the island; Quit button
 - Headphone battery when you connect AirPods and other headphones that report it
 - The floating Alpi stays the default
 - Calmer motion throughout, no more bouncing; the floating Alpi redraws less while resting
 - Fixed: when text recognition in macOS got stuck, it could block AirDrop, search and converting files in Alpi
+- Fixed: screenshots no longer stop arriving when a second copy of Alpi quits
 
 ## 0.9 Beta – new look, search, step guides
 
