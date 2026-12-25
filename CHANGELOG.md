@@ -21,6 +21,9 @@
 - Calmer motion throughout, no more bouncing; the floating Alpi redraws less while resting
 - Fixed: when text recognition in macOS got stuck, it could block AirDrop, search and converting files in Alpi
 - Fixed: screenshots no longer stop arriving when a second copy of Alpi quits
+- Security: file names starting with “-” could run commands or delete originals when packing several files into a ZIP (earlier versions are affected, please update)
+- Security: converting a web archive no longer loads anything from the internet
+- Fixed: folder rules move an original to the Trash only after its conversion has worked
 
 ## 0.9 Beta – new look, search, step guides
 
