@@ -71,7 +71,7 @@ Details: [privacy policy](https://turqislabs.netlify.app/alpi/privacy.html).
 
 This is a beta – bugs are expected and every report helps.
 
-- In Alpi: **menu bar icon › Send Feedback** (fills in your Alpi and macOS version)
+- In Alpi: **menu bar icon › Send Feedback**, or right-click the island › **All Features … › Send Feedback** (fills in your Alpi and macOS version)
 - Here: [report a bug](https://github.com/turqislabs/alpi/issues/new?template=bug_report.yml) · [suggest an idea](https://github.com/turqislabs/alpi/issues/new?template=feature_request.yml)
 - No GitHub account: [musa.oezdil@icloud.com](mailto:musa.oezdil@icloud.com)
 - Security issues: please see [SECURITY.md](SECURITY.md) instead of opening a public issue.
@@ -111,7 +111,8 @@ Voraussetzung: macOS 14 oder neuer; Apple-Intelligence-Funktionen ab macOS 26 au
 Alles läuft auf deinem Mac, nichts wird hochgeladen. Nur einmal am Tag fragt Alpi bei GitHub, ob es eine
 neue Version gibt (abschaltbar).
 
-Feedback: in Alpi über **Menüleisten-Symbol › Feedback geben**, hier als
+Feedback: in Alpi über **Menüleisten-Symbol › Feedback geben** oder Rechtsklick auf die Insel ›
+**Alle Funktionen … › Feedback geben**, hier als
 [Fehler](https://github.com/turqislabs/alpi/issues/new?template=bug_report.yml) /
 [Idee](https://github.com/turqislabs/alpi/issues/new?template=feature_request.yml) oder per
 [E-Mail](mailto:musa.oezdil@icloud.com). Danke fürs Testen!

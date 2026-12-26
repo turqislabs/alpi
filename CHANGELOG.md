@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.11.1 Beta – one Alpi is enough
+
+- When Alpi lives in the island, its menu bar icon stays away (Settings › Island brings it back)
+- Right-click the island › All Features … opens the full menu
+- Bigger, filled symbols in the island
+- Opening Alpi again from Finder or Spotlight shows its settings
+
 ## 0.11 Beta – Alpi moves into the notch
 
 - Alpi Island: a third home around the camera (Settings › General); a small capsule in the menu bar on Macs without a notch
